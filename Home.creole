@@ -3,9 +3,9 @@ Open Replicator is a high performance MySQL binlog parser written in Java. It un
 ===maven===
 {{{
 <dependency>
-	<groupId>open-replicator</groupId>
+	<groupId>com.zendesk</groupId>
 	<artifactId>open-replicator</artifactId>
-	<version>1.0.0</version>
+	<version>1.3.5</version>
 </dependency>
 }}}
 
